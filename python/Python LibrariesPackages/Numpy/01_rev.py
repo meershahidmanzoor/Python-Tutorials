@@ -1,0 +1,21 @@
+import numpy as np
+from pyparsing import Char
+a=np.array([1,2,3,4,5],dtype=int)
+print("Int array:---->>",a)
+b=np.array([1,2,3,4,5],dtype=float)
+print("Float array:->>>",b)
+c=np.array([1,2,3,4,5],dtype=complex)
+print("Complex array:->>>",c)
+d=np.array([True,False,True],dtype=bool)
+print("Boolean array:->>>",d)
+nums=range(5)
+x=iter(nums)
+y=np.fromiter(x,dtype=int)
+print(y)
+
+e=np.arange(2,10,2)
+print(e)
+f=np.linspace(1,10,5)
+print(f)
+g=np.logspace(0,1,5)
+print(g)

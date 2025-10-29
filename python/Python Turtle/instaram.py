@@ -1,0 +1,30 @@
+from turtle import *
+import turtle
+from time import sleep
+tut=turtle.Turtle()
+tut.pensize(25)
+b=turtle.Screen()
+tut.color("white")
+b.bgpic("python\Python Turtle\SodaPDF-converted-gradient-background-instagram-free-vector.gif")
+#sleep(10)
+for i in range(4):
+    tut.fd(200)
+    tut.circle(50,90)
+
+tut.penup()
+tut.goto(100,70)
+tut.pendown()
+tut.circle(70)
+tut.penup()
+tut.goto(190,215)
+tut.pendown()
+tut.begin_fill()
+tut.circle(5)
+tut.end_fill()
+tut.hideturtle()
+tut.up()
+tut.goto(-100,-100)
+tut.down()
+style=('courier',20,'italic')
+tut.write("Designed by Shahid Manzoor",font=style,align='center')
+done()

@@ -1,0 +1,11 @@
+from calc import *
+a=int(input("enter ist number:->"))
+b=int(input("enter 2nd number-->"))
+c=add(a,b)
+print("addition=",c)
+d=sub(a,b)
+print("subtraction=",d)
+e=mul(a,b)
+print("multiplication=",e)
+f=div(a,b)
+print("division=",f)

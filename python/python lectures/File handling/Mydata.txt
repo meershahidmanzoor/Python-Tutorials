@@ -1,0 +1,6 @@
+Name=shahid Manzoor
+class =sy btec(cse)
+roll no=44
+div=b
+R/o:sopore kashmir
+new data written

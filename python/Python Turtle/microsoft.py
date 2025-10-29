@@ -1,0 +1,57 @@
+from turtle import *
+import turtle
+from time import sleep
+tut=turtle.Turtle()
+tut.shape("arrow")
+tut.color("black")
+win=turtle.Screen()
+win.bgcolor("black")
+sleep(10)
+tut.begin_fill()
+tut.fillcolor("red")
+for i in range(4):
+    tut.fd(100)
+    tut.left(90)
+tut.end_fill()
+tut.up()
+tut.fd(105)
+tut.down()
+tut.begin_fill()
+tut.fillcolor("#7cbb00")
+for i in range(4):
+    tut.fd(100)
+    tut.left(90)
+tut.end_fill()
+
+tut.up()
+tut.fd(100)
+tut.right(90)
+tut.fd(5)
+tut.down()
+
+tut.begin_fill()
+tut.fillcolor("#ffbb00")
+for i in range(4):
+  
+    tut.fd(100)
+    tut.right(90)
+tut.end_fill()
+tut.up()
+tut.fd(100)
+tut.right(90)
+tut.fd(105)
+tut.down()
+tut.begin_fill()
+tut.fillcolor("#00a1f1")
+for i in range(4):
+    tut.fd(100)
+    tut.right(90)
+tut.end_fill()
+tut.hideturtle()
+tut.up()
+tut.goto(30,150)
+tut.down()
+tut.color("white")
+style=('bold',20,'bold')
+tut.write("designed by Shahid",font=style)
+done()
